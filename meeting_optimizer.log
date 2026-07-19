@@ -1,0 +1,429 @@
+2025-09-19 16:22:47,960 - meeting_optimizer - INFO - Database initialized successfully
+2025-09-19 16:22:47,974 - meeting_optimizer - INFO - Added 20 sample meetings
+2025-09-19 16:22:47,985 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 16:22:56,983 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 16:22:58,017 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 16:22:59,371 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 16:23:23,561 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 16:23:24,585 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 16:23:59,522 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 16:24:01,448 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 17:38:27,262 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:30:50,412 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:30:53,523 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:30:58,017 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:30:58,744 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:31:05,883 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:31:07,802 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:31:11,826 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:31:11,858 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 18:31:18,337 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:31:18,365 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 18:34:11,925 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:34:16,600 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:34:21,441 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:34:22,525 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:34:24,741 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:34:24,769 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 18:34:33,259 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:34:33,951 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:38:00,208 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:38:02,747 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:38:05,383 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:38:06,550 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:38:10,842 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:38:10,862 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 18:41:28,821 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:41:31,054 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:41:32,830 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:41:33,764 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:41:36,129 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:41:36,157 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 18:41:37,341 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:22,330 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:24,306 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:26,284 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:26,950 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:30,712 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:30,738 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 18:42:31,916 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:34,179 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:34,353 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:38,721 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:38,746 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 18:42:39,921 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:43,858 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:43,888 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 18:42:44,991 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:42:58,605 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:43:00,808 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:43:02,091 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:43:03,088 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:43:06,043 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 18:43:06,070 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 18:43:07,148 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:01:02,186 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:01:04,320 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:01:10,638 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:01:13,088 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:01:15,225 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:01:15,253 - meeting_optimizer - INFO - Added 5 sample meetings
+2025-09-19 19:01:16,432 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:01:21,564 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:01:22,462 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:11:17,559 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:11:19,135 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:28:10,095 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:28:13,249 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:28:23,178 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:28:24,098 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:28:26,790 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:28:27,519 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:28:31,132 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:28:31,989 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:38:18,423 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:38:20,775 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:38:23,766 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-19 19:38:25,412 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 10:44:07,827 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 10:44:07,907 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 10:44:11,919 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 10:44:16,040 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 10:44:18,762 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 11:13:41,657 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 11:13:44,557 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 11:13:47,188 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 11:13:47,994 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 13:19:32,839 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-22 13:19:32,839 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-22 13:19:37,471 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-22 13:19:45,211 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-22 13:19:45,216 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 13:19:48,370 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 13:19:49,913 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 13:19:50,712 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 13:23:10,206 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 13:28:12,382 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 13:29:12,578 - meeting_optimizer - ERROR - Upload error for Charlie: name 'extract_text_from_file' is not defined
+2025-09-22 13:29:29,694 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 13:30:31,837 - meeting_optimizer - ERROR - Upload error for Charlie: name 'extract_text_from_file' is not defined
+2025-09-22 13:30:31,844 - meeting_optimizer - ERROR - Upload error for Jack: name 'extract_text_from_file' is not defined
+2025-09-22 13:30:41,658 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 13:31:44,555 - meeting_optimizer - ERROR - Upload error for Charlie: name 'extract_text_from_file' is not defined
+2025-09-22 13:31:44,557 - meeting_optimizer - ERROR - Upload error for Jack: name 'extract_text_from_file' is not defined
+2025-09-22 19:44:00,150 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-22 19:45:03,200 - meeting_optimizer - ERROR - Upload error for Charlie: name 'extract_text_from_file' is not defined
+2025-09-22 19:45:03,203 - meeting_optimizer - ERROR - Upload error for Jack: name 'extract_text_from_file' is not defined
+2025-09-23 11:13:42,752 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 11:13:42,752 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 11:13:48,888 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-23 11:13:48,903 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:13:48,948 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:13:53,899 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:14:01,488 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:14:02,658 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:16:40,740 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:16:45,825 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:21:40,733 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:21:45,578 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:21:47,058 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:21:48,583 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:21:49,114 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:21:52,212 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:21:53,321 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:22:36,340 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-23 11:22:38,559 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-23 11:22:41,090 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-23 11:22:42,543 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-23 11:22:44,449 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-23 11:23:40,927 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-23 11:24:35,958 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:24:40,253 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:26:58,563 - meeting_optimizer - ERROR - Upload processing error for Charlie: name 'extract_text_from_file' is not defined
+2025-09-23 11:26:58,567 - meeting_optimizer - ERROR - Upload processing error for Jack: name 'extract_text_from_file' is not defined
+2025-09-23 11:47:54,250 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:47:55,701 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:47:58,415 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:47:59,348 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:49:34,202 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:49:38,948 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:51:02,518 - meeting_optimizer - ERROR - Upload processing error for Charlie: name 'Path' is not defined
+2025-09-23 11:51:02,532 - meeting_optimizer - ERROR - Upload processing error for Jack: name 'Path' is not defined
+2025-09-23 11:52:42,240 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:52:44,387 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:52:46,087 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:52:47,191 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:54:32,357 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:54:35,661 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:56:30,808 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 11:57:29,298 - meeting_optimizer - INFO - Cleaned up temp directory: C:\Users\CT_USER\AppData\Local\Temp\tmp4bgswn98
+2025-09-23 12:01:07,677 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:01:12,866 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:01:15,844 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:01:16,486 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:02:47,512 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:02:51,132 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:15:08,398 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:15:09,742 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:15:11,539 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:15:12,373 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:16:44,335 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:16:47,924 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:19:11,744 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 12:19:11,744 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 12:19:17,191 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-23 12:19:17,193 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:19:20,022 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:19:21,659 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:19:22,218 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:20:55,889 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:20:59,923 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:27:02,790 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 12:27:02,790 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 12:27:07,823 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-23 12:27:07,823 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:27:34,120 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:27:35,638 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:27:36,364 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:29:41,910 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:29:45,478 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:31:43,492 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-23 12:32:15,558 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-23 12:33:18,546 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:33:20,369 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:33:22,025 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:33:22,681 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:36:47,617 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:36:51,554 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:39:21,196 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-23 12:39:27,967 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:41:04,462 - meeting_optimizer - INFO - Cleaned up temp directory: C:\Users\CT_USER\AppData\Local\Temp\tmpyh3quj8f
+2025-09-23 12:48:44,221 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:48:52,628 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:48:54,342 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:48:55,100 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:51:00,658 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:51:09,169 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:52:36,991 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 12:53:39,477 - meeting_optimizer - INFO - Cleaned up temp directory: C:\Users\CT_USER\AppData\Local\Temp\tmpv1l54cpx
+2025-09-23 13:07:55,514 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 13:07:55,514 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 13:07:59,978 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-23 13:07:59,979 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:08:13,996 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:08:16,401 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:08:17,096 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:10:17,581 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:10:21,339 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:12:59,270 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:14:01,564 - meeting_optimizer - INFO - Cleaned up temp directory: C:\Users\CT_USER\AppData\Local\Temp\tmpiu3a0x90
+2025-09-23 13:35:08,290 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:35:10,040 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:35:11,683 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:35:12,398 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:36:40,945 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 13:36:40,946 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 13:36:50,603 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:36:55,146 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:38:16,518 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 13:38:16,518 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 13:38:24,483 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 13:39:22,917 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 13:39:22,917 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 13:39:28,147 - meeting_optimizer - INFO - Cleaned up temp directory: C:\Users\CT_USER\AppData\Local\Temp\tmp0wpode4i
+2025-09-23 15:30:00,875 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 15:30:00,875 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 15:30:06,287 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-23 15:30:06,300 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:30:06,347 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:30:12,163 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:30:14,347 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:30:14,896 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:31:52,725 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 15:31:52,726 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 15:34:08,764 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:34:09,972 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:34:11,707 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:34:12,473 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:36:28,032 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 15:36:28,033 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 15:36:51,947 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:36:55,735 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:39:06,357 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 15:39:06,357 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 15:39:21,339 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-23 15:41:00,052 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-23 15:41:00,053 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 15:41:05,276 - meeting_optimizer - INFO - Cleaned up temp directory: C:\Users\CT_USER\AppData\Local\Temp\tmpl_v0qxix
+2025-09-24 11:02:56,455 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-24 11:02:56,456 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-24 11:03:01,816 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-24 11:03:01,834 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 11:03:01,875 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 11:03:06,956 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 11:03:20,417 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 11:16:09,031 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 11:16:11,563 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 11:16:12,438 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 11:16:47,727 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:16:57,893 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:17:00,132 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:17:02,094 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:17:19,771 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:17:32,217 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:17:34,167 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:17:43,654 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:17:51,840 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:18:01,941 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:18:04,304 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:18:06,256 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:18:15,718 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:18:23,884 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:18:34,006 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:18:36,366 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:18:47,787 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 11:18:48,630 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-24 11:18:48,630 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-24 11:18:55,990 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 13:24:40,581 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 13:24:40,871 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-24 13:24:40,872 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-24 13:24:41,729 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 13:25:47,995 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-24 13:25:47,996 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-24 17:14:45,975 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-24 17:14:45,975 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-24 17:14:51,217 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-24 17:14:51,226 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:15:20,957 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-24 17:15:20,957 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-24 17:15:25,866 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-24 17:15:25,879 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:15:25,926 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:15:29,684 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:15:37,303 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:15:38,769 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:15:41,766 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:15:42,340 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:16:32,408 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:16:44,349 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 17:16:46,410 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 17:16:48,976 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 17:16:59,151 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 17:17:10,277 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 17:17:31,240 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 17:17:33,404 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 17:17:42,351 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-24 17:18:46,540 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-24 17:18:46,540 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-24 17:18:52,055 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-24 17:18:52,061 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:18:56,855 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:18:59,365 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:18:59,923 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-24 17:20:25,957 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-24 17:20:25,958 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-25 13:46:49,229 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-25 13:46:49,230 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-25 13:46:55,323 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-25 13:46:55,330 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 13:46:57,905 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 13:52:19,715 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 13:52:24,256 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 13:52:25,365 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 13:52:26,406 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 13:53:02,123 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-25 13:53:04,423 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-25 13:53:06,514 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-25 13:54:20,147 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-25 13:54:25,644 - meeting_optimizer - ERROR - LLM API request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-09-25 13:54:54,281 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-25 13:54:54,281 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-25 18:35:45,743 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-25 18:35:45,743 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-25 18:35:50,450 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-25 18:35:50,456 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:35:52,132 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:35:53,516 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:35:54,622 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:42:01,476 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-25 18:42:01,476 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-25 18:42:06,022 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-25 18:42:06,027 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:42:09,072 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:42:10,639 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:42:11,512 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:44:40,278 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:44:41,481 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:44:43,523 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:44:44,130 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:46:47,781 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-25 18:46:47,782 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-25 18:57:49,559 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:57:52,704 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:57:55,921 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 18:57:57,085 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 19:00:03,903 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-25 19:00:03,903 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-25 19:13:27,521 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 19:13:29,268 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 19:13:31,068 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 19:13:32,523 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-25 19:15:35,018 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-25 19:15:35,018 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 10:59:55,196 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-26 10:59:55,196 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 10:59:59,912 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-26 10:59:59,916 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 11:00:03,186 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 11:00:07,221 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 11:00:08,029 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 11:00:13,660 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 11:16:16,105 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-26 11:16:16,105 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 11:19:54,616 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 11:43:26,069 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-26 11:43:26,069 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 11:54:30,719 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 11:54:31,505 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 11:56:19,593 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-26 11:56:19,593 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 12:01:37,504 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 12:08:01,237 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 12:15:34,056 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-26 12:15:34,056 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 12:15:41,724 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-26 12:15:41,724 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 12:16:26,076 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 12:16:40,441 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 12:17:19,932 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 12:17:23,891 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-26 12:52:41,299 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-26 12:52:41,299 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 10:47:36,549 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-29 10:47:36,549 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 10:47:40,900 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-29 10:47:40,906 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-29 10:47:49,537 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-29 10:47:50,346 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-29 10:49:41,175 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-29 10:49:41,175 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 11:08:56,772 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-29 12:17:16,803 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-29 12:17:16,804 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 12:17:22,147 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-29 12:17:22,151 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-29 12:50:42,531 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-29 12:50:42,531 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 12:50:47,364 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-29 12:50:47,368 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-29 13:21:38,366 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-29 13:21:38,367 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 13:21:43,415 - meeting_optimizer - INFO - ✅ Embedding model 'all-MiniLM-L6-v2' loaded successfully
+2025-09-29 13:21:43,419 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-29 13:40:37,885 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-29 13:40:37,886 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 13:40:58,162 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-29 13:40:59,084 - meeting_optimizer - INFO - Fixed 0 meetings with NULL files/participants
+2025-09-29 13:42:40,149 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-29 13:42:40,149 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
